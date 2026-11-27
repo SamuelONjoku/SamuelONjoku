@@ -45,5 +45,5 @@ I intend to use this GitHub profile to document computational explorations, scie
 ## Academic Profile
 
 - **ORCID:** https://orcid.org/0000-0002-0149-6269
-- **LinkedIn:** https://linkedin.com/in/samuel-njoku-3ab519273  
+- **LinkedIn:** www.linkedin.com/in/samuel-o-njoku-3ab519273  
 - **Personal Website:** Coming soon.
